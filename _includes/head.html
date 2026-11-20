@@ -11,7 +11,9 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="assets/css/main.css">
+{% comment %} ?v=build time gives the stylesheet a new address after every update, so a browser
+   never shows the new page with an old cached stylesheet (homepage.js does the same). {% endcomment %}
+<link rel="stylesheet" href="assets/css/main.css?v={{ site.time | date: '%s' }}">
 
 <meta http-equiv="cleartype" content="on">
 <base target="_blank">
