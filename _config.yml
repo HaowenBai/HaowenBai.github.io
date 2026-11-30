@@ -10,7 +10,8 @@ title                    : "Haowen Bai"
 description              : "Postdoctoral Research Fellow"
 description_zh           : "博士后研究员"   # *_zh fields: what the Chinese version shows
 repository               : "HaowenBai/HaowenBai.github.io"
-google_scholar_citations : 3396   # Google Scholar total citations, shown under Publications. Updated by hand (2026-11-20).
+google_scholar_citations : 3481   # Google Scholar total citations, shown under Publications. Updated by hand,
+google_scholar_citations_date : "2026-11-30"   # together with the date it was read, shown after the number
 news_shown               : 5      # News: only the newest 5 are shown, the rest fold under a "More news" button
 
 # google analytics

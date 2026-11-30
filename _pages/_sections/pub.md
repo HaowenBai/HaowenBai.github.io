@@ -1,9 +1,10 @@
 # 📝 <span class="lang-en">Publications</span><span class="lang-zh">论文</span>
 
-{% comment %} The citation count is google_scholar_citations in _config.yml, updated by hand.
+{% comment %} The citation count and the date it was read are google_scholar_citations and
+  google_scholar_citations_date in _config.yml, updated by hand.
   Each paper's BibTeX is in _data/bibtex.yml; the line "include bibtex.html key=..." under a paper shows it folded
   (inside a list item, indent that line by two spaces and leave a blank line before it). {% endcomment %}
-<span class="lang-en">For the full list of papers, see [Google Scholar]({{ site.author.googlescholar }}) (citations: {{ site.google_scholar_citations }}).</span><span class="lang-zh">完整的文章列表见[谷歌学术]({{ site.author.googlescholar }})（总引用：{{ site.google_scholar_citations }}）。</span>
+<span class="lang-en">For the full list of papers, see [Google Scholar]({{ site.author.googlescholar }}) (citations: {{ site.google_scholar_citations }}, as of {{ site.google_scholar_citations_date }}).</span><span class="lang-zh">完整的文章列表见[谷歌学术]({{ site.author.googlescholar }})（总引用：{{ site.google_scholar_citations }}，截至 {{ site.google_scholar_citations_date }}）。</span>
 
 ## <span class="lang-en">First-Author</span><span class="lang-zh">第一作者</span>
 
