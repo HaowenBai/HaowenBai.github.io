@@ -109,6 +109,20 @@ IEEE Transactions on Geoscience and Remote Sensing (**TGRS**), 62, pp. 1-12, 202
 
 ## <span class="lang-en">Collaborative Works</span><span class="lang-zh">合作论文</span>
 
+- ``IEEE JSTARS 2026`` **AnyRoad: A Frequency-Aware Adapter Framework for Road Segmentation With Segment Anything Model**  
+IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (**JSTARS**), 19, pp. 30620-30636, 2026.  
+Lilun Deng, Jiangshe Zhang, <span class="me">**Haowen Bai**</span>, Yukun Cui, Shuang Xu, Chunxia Zhang, Long Wu, Yan Wang, Zixiang Zhao  
+[**Paper**](https://ieeexplore.ieee.org/document/11640974)
+
+  {% include bibtex.html key="deng2026anyroad" %}
+
+- ``Remote Sensing 2026`` **STAIT: A Spatio-Temporal Alternating Iterative Transformer for Multi-Temporal Remote Sensing Image Cloud Removal**  
+**Remote Sensing**, 18(4), 596, 2026.  
+Yukun Cui, Jiangshe Zhang, <span class="me">**Haowen Bai**</span>, Zixiang Zhao, Lilun Deng, Shuang Xu, Chunxia Zhang  
+[**Paper**](https://www.mdpi.com/2072-4292/18/4/596)
+
+  {% include bibtex.html key="cui2026stait" %}
+
 - ``NeurIPS 2025``<span class="hl"> (Spotlight)</span> **A Unified Solution to Video Fusion: From Multi-Frame Learning to Benchmarking.**   
 Neural Information Processing Systems (**NeurIPS**), 2025.  
 Zixiang Zhao, <span class="me">**Haowen Bai**</span>, Bingxin Ke, Yukun Cui, Lilun Deng, Yulun Zhang, Kai Zhang, Konrad Schindler  

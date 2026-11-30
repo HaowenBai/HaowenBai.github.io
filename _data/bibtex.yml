@@ -4,6 +4,7 @@
 # Taken from the publishers' records and checked against OpenAlex on 2026-11-20:
 # CVF and IEEE (Crossref) for CVPR / ICCV, Crossref for the journals, PMLR for ICML,
 # NeurIPS Foundation (Crossref) for NeurIPS. Pages follow the DOI version.
+# AnyRoad (IEEE JSTARS) and STAIT (MDPI Remote Sensing) added on 2026-11-30, from Crossref, checked against OpenAlex.
 # Keys are in the Google Scholar style: first author + year + first word of the title.
 
 # ---- first-author papers ----
@@ -64,6 +65,29 @@ bai2024simultaneous: |
   }
 
 # ---- collaborative works ----
+
+deng2026anyroad: |
+  @article{deng2026anyroad,
+    title   = {AnyRoad: A Frequency-Aware Adapter Framework for Road Segmentation With Segment Anything Model},
+    author  = {Deng, Lilun and Zhang, Jiangshe and Bai, Haowen and Cui, Yukun and Xu, Shuang and Zhang, Chunxia and Wu, Long and Wang, Yan and Zhao, Zixiang},
+    journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+    volume  = {19},
+    pages   = {30620--30636},
+    year    = {2026},
+    doi     = {10.1109/jstars.2026.3720519}
+  }
+
+cui2026stait: |
+  @article{cui2026stait,
+    title   = {STAIT: A Spatio-Temporal Alternating Iterative Transformer for Multi-Temporal Remote Sensing Image Cloud Removal},
+    author  = {Cui, Yukun and Zhang, Jiangshe and Bai, Haowen and Zhao, Zixiang and Deng, Lilun and Xu, Shuang and Zhang, Chunxia},
+    journal = {Remote Sensing},
+    volume  = {18},
+    number  = {4},
+    pages   = {596},
+    year    = {2026},
+    doi     = {10.3390/rs18040596}
+  }
 
 zhao2025unified: |
   @inproceedings{zhao2025unified,
